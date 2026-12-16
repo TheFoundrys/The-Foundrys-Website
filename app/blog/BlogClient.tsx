@@ -47,6 +47,17 @@ const getPostImageUrl = (image: unknown) => {
 
 const STATIC_RESEARCH_POSTS: Post[] = [
     {
+        _id: "res-teachers-professional-experience",
+        title: "Understanding Teacher’s Professional Experience: Psychological, Pedagogical and Relational Perspectives",
+        slug: { current: "understanding-teachers-professional-experience" },
+        publishedAt: "2026-12-16T00:00:00Z",
+        mainImage: { static: true, url: "/images/research/teachers_professional_experience_cover.jpg" },
+        category: "Research",
+        readTime: "Journal",
+        excerpt: "Hong Kong International Journal of Research Studies (ISSN: 3078-4018, Vol. 4, Issue 2, July–December 2026) research paper by J.P. Pramod et al. examining how psychological well-being, pedagogical competencies, and relational perspectives shape teachers' professional identity and effectiveness.",
+        link: "/papers/understanding-teachers-professional-experience.pdf"
+    },
+    {
         _id: "res-schottky-diodes-gan",
         title: "Electrical Transport Characteristics of Au/SiO₂/n-GaN MIS Schottky Diodes across a Wide Temperature Range",
         slug: { current: "electrical-transport-characteristics-ausio2-ngan-mis-schottky-diodes" },
